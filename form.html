@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title> Criando um form com tailwind</title>
+</head>
+
+<body class="bg-pink-400 h-screen flex items-center justify-center">
+    <form action="" class="bg-white p-6 rounded-lg shadow max-w-md space-y-4 m-auto">
+        <div>
+            <label for="nome" class="block text-sm font medium mb-1">nome </label>
+            <input typer="text" id="nome" class="w-full border px-4 py-4 rounded"></input>
+        </div>
+        <div>
+            <label for="e-mail" class="block text-sm font medium mb-1">e-mail </label>
+            <input typer="e-mail" id="e-mail" class="w-full border px-4 py-4 rounded"></input>
+        </div>
+        <div>
+            <label for="msg" class="block text-sm font medium mb-1">mensagem</label>
+            <textarea typer="text" id="msg" class="w-full border px-4 py-4 rounded"></textarea>
+        </div>
+        <button type="button" class="bg-pink-300 text-white px-4 py-2 rounded"> Enviar</button>
+    </form>
+</body>
+
+</html>
